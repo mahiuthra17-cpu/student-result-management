@@ -12,28 +12,33 @@
 
     <h1>Student Result Management System</h1>
 
-    <form>
+    <form id="resultForm">
 
         <label>Student Name</label>
-        <input type="text" placeholder="Enter Student Name">
+        <input type="text" id="name" placeholder="Enter Student Name" required>
 
         <label>Register Number</label>
-        <input type="text" placeholder="Enter Register Number">
+        <input type="text" id="regno" placeholder="Enter Register Number" required>
 
         <label>Java Mark</label>
-        <input type="number" placeholder="Enter Java Mark">
+        <input type="number" id="java" min="0" max="100" required>
 
         <label>HTML Mark</label>
-        <input type="number" placeholder="Enter HTML Mark">
+        <input type="number" id="html" min="0" max="100" required>
 
         <label>CSS Mark</label>
-        <input type="number" placeholder="Enter CSS Mark">
+        <input type="number" id="css" min="0" max="100" required>
 
         <button type="submit">Calculate Result</button>
+        <button type="reset">Clear</button>
 
     </form>
 
+    <div id="output"></div>
+
 </div>
+
+<script src="script.js"></script>
 
 </body>
 </html>
